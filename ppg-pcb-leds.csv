@@ -1,0 +1,8 @@
+"#","Reference","Qty","Value","Footprint","DNP"
+"1","D1, D2, D3","3","LED","ppg:LED910E",""
+"2","D4, D5, D6","3","LED","ppg:LED1300E",""
+"3","FM1, FM2, FM3","3","Fiducial","Fiducial:Fiducial_1mm_Mask2mm",""
+"4","J2","1","Conn_01x07","Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical",""
+"5","R9, R11, R13","3","50R","Resistor_SMD:R_0805_2012Metric",""
+"6","R15, R16, R17","3","33R","Resistor_SMD:R_0805_2012Metric",""
+"7","TP1, TP2, TP3, TP4, TP5, TP6","6","TestPoint","TestPoint:TestPoint_Keystone_5000-5004_Miniature",""
